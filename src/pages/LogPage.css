@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+  }
+  
+  .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  
+  .login-form {
+    background-color: rgb(39, 39, 39);
+    padding: 2rem;
+    border-radius: 20px;
+    width: 500px;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(58, 58, 58);
+  }
+
+  .login-form {
+  /* Sombra apenas embaixo */
+  box-shadow: 0px 8px 30px 6px rgb(243, 239, 3),
+  /* Sombra apenas na direita */
+  8px 0px 30px 2px rgb(243, 239, 3),
+  /* Sombra apenas no topo */
+  0px -8px 30px 1px rgb(243, 239, 3),
+  /* Sombra apenas na esquerda */
+  -8px 0px 30px -7px rgb(243, 239, 3);
+}
+
+  
+  .login-form h1 {
+    color: yellow;
+    margin-bottom: 1rem;
+    text-align: center;
+    text-shadow: 0 0 30px yellow;
+  }
+  
+  
+  .submit-btn{
+    padding: 0.75rem;
+    background-color: rgb(251, 255, 0);
+    color: black;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    position: relative; 
+    top: 18vh;
+  }
+  
+  .submit-btn:hover {
+    transform: scale(1.1);
+    background-color: rgb(251, 255, 0);
+    box-shadow: 0 0 30px yellow;
+    transition: 1s;
+  }
+  
+  .password-wrapper, .emailInput{
+    position: relative;
+    width: 100%;
+    top: 7vh;
+  }
+  
+  .password-wrapper input, .emailInput input {
+    width: 100%;
+    padding-right: 40px; 
+    padding-left: 10px;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .password-wrapper, .emailInput{
+    position: relative;
+    
+  }
+  
+
+  .emailInput{
+    margin-top: 40px;
+    margin-bottom: 10px;
+  }
+
+  .escrito{
+    color: yellow;
+  }
+  

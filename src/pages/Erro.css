@@ -1,0 +1,49 @@
+.erro-container {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;      
+    justify-content: center;   
+    align-items: center;       
+    text-align: center;  
+}
+
+.Texto-erro{
+    margin: 10px 0;  
+    color: #ff0000;
+    text-shadow:
+  0 0 3px white,
+  0 0 5px white;
+}
+
+.botao{
+    padding: "12px";
+    background-color: "#Daa520";
+    color: "#000000";
+    border: "none";
+    border-radius: "6px";
+    font-size: "16px";
+    cursor: "pointer";
+    background-color: #ff0000;       
+    color: black;                    
+    padding: 12px 40px;              
+    font-size: 16px;                
+    border: none;                    
+    border-radius: 8px;              
+    cursor: pointer;                 
+    width: 100%;                     
+    max-width: 350px;                
+    display: block;                 
+    margin: 20px auto;               
+    text-align: center;              
+    transition: background-color 0.3s ease;
+    text-shadow:
+  0 0 3px white,
+  0 0 5px white;
+  }
+
+  .botao:hover {
+  background-color: #d41919c5;       
+}

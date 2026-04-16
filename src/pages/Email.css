@@ -1,0 +1,61 @@
+
+
+#container-box{
+  height: max-con;
+  display: grid;
+  place-items: center;
+  min-height: 87vh;
+}
+
+.FullForm{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(27, 27, 27);
+  min-height: 50vh;
+  width: 45vh;
+  gap: 15px;
+  border-radius: 40px;
+  box-shadow: 0 0 40px gold;
+}
+
+.formItem{
+  width: 100%;
+  margin-top: 15px;
+}
+
+.FullForm button{
+  border: 1px solid green;
+  background-color: yellow;
+  border: none;
+  border-radius: 20px;
+  width: 30vh;
+  height: 5vh;
+
+}
+
+h2{
+  margin-top: 20px;
+  color: white;
+  text-shadow: 0 0 10px yellow;
+}
+
+.formItem label{
+  color: yellow;
+}
+
+.formItem input, .formItem textarea{
+  width: 30vh;
+}
+
+.formItem textarea{
+  height: 10vh;
+}
+
+.formItem button:hover{
+  transform: scale(1.2);
+  color: white;
+  text-shadow: 0 0 20px black;
+  font-size: larger;
+}
+

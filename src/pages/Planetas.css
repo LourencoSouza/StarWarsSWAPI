@@ -1,0 +1,85 @@
+.pagina {
+  min-height: 100vh;
+  background-color: #000;
+  color: white;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titulo {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.erro {
+  color: red;
+  margin-bottom: 1rem;
+}
+
+.grade-planetas {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2rem;
+  max-width: 1800px;
+  margin: 0 auto;
+  justify-items: center;
+  align-items: center;
+  padding-bottom: 4rem;
+}
+
+.card-planeta {
+  width: 330px;
+  height: 510px;
+  background-color: #111;
+  border: 2px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease;
+  transform-origin: center;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.card-planeta:hover {
+  transform: scale(1.2);
+  z-index: 10;
+}
+
+.imagem-planeta-grande {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.info-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.88);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  overflow-y: auto;
+}
+
+.card-planeta:hover .info-hover {
+  opacity: 1;
+}
+
+.info-hover h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}

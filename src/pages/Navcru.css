@@ -1,0 +1,42 @@
+
+.organiza {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    position: relative; 
+    min-height: 80px; 
+}
+
+.Navbar img {
+    height: 80px;
+    width: 80px;
+    
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    display: block;
+    z-index: 10; 
+}
+
+.Navbar {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    margin: 10px; 
+    padding: 10px 0;
+}
+
+.item{
+    font-size: large;
+    color: white;
+    
+}
+
+.item :hover{
+    transform: scale(1.2);
+    color: white;
+}
